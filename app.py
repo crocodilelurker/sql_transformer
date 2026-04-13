@@ -20,14 +20,14 @@ st.divider()
 st.subheader("1. Database Context")
 context = st.text_area(
     "Enter the CREATE TABLE statement:", 
-    value="CREATE TABLE employees (id INTEGER, name VARCHAR, salary INTEGER, department VARCHAR)",
+    value="CREATE TABLE students (name VARCHAR, age INTEGER)",
     height=100
 )
 
 st.subheader("2. English Query")
 question = st.text_input(
     "Ask a question in plain English:", 
-    value="What is the name of the employee in the Sales department with a salary greater than 50000?"
+    value="What is the name of the student with age greater than 20?"
 )
 
 # Generation Button
