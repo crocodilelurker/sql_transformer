@@ -4,7 +4,7 @@ import time
 
 from inference import load_model_and_tokenizer, generate_sql
 
-st.set_page_config(page_title="Text-to-SQL SLM", page_icon="🤖", layout="centered")
+st.set_page_config(page_title="Text-to-SQL SLM",  layout="centered")
 
 @st.cache_resource
 def init_system():
